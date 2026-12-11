@@ -1,0 +1,8 @@
+{
+  "name": "AutoSnapshot 1.4.x",
+  "type": "plugin",
+  "name_in_evo": "AutoSnapshot 1.4.x",
+  "category": "Admin",
+  "description": "Automatic database snapshot backup plugin for Evolution CMS 1.4.x",
+  "author": "Nicola Lambathakis"
+}
