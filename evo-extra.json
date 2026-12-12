@@ -2,7 +2,8 @@
   "name": "AutoSnapshot 1.4.x",
   "type": "plugin",
   "name_in_evo": "AutoSnapshot 1.4.x",
-  "category": "Manager",
+  "category": "Utilities",
   "description": "Automatic database snapshot backup plugin for Evolution CMS 1.4.x",
-  "author": "Nicola Lambathakis"
+  "author": "Nicola1971",
+  "image": "assets/plugins/AutoSnapshot/thumb.webp"
 }
